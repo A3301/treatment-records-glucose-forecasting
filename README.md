@@ -1,6 +1,6 @@
 # Treatment records and postprandial glucose forecasting in insulin-treated type 2 diabetes
 
-M2D1 research software, analysis settings and aggregate results. The historical analysis code and results are in `historical/`. The exploratory record-availability and regimen analyses are in `followup/`. Historical H5–H8 and M2-S1/M2-S2 correspond to H1–H4 and S1/S2 in the article.
+Research software, analysis settings and aggregate results for the study of treatment records and postprandial glucose forecasting. The historical analysis code and results are in `historical/`. The exploratory record-availability and regimen analyses are in `followup/`. The historical hypothesis labels H5–H8 correspond to H1–H4 in the article. Scenario S1 evaluates new participants and S2 uses first-day personalisation.
 
 ## Data sources
 
@@ -28,4 +28,4 @@ python ./followup/audit_regimen.py --repo ./historical --scratch ./local_run/dat
 
 ## License and citation
 
-See [LICENSE](LICENSE) for the MIT license applicable to this software and associated documentation. The original datasets have their own terms as identified above. Cite release v1.0.0 using [CITATION.cff](CITATION.cff). `SHA256SUMS.json` lists each file digest in the release.
+See [LICENSE](LICENSE) for the MIT license applicable to this software and associated documentation. The original datasets have their own terms as identified above. Cite release v1.0.1 using [CITATION.cff](CITATION.cff). `SHA256SUMS.json` lists each file digest in the release.

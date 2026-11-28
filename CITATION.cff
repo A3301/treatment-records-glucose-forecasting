@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: Cite this version if you use the software or aggregate results.
 title: Treatment records and postprandial glucose forecasting in insulin-treated type 2 diabetes
 type: software
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-11-28
 license: MIT
-repository-code: https://github.com/A3301/m2d1-treatment-records-glucose-forecasting
+repository-code: https://github.com/A3301/treatment-records-glucose-forecasting
 authors:
   - family-names: Yildiz
     given-names: Ali
