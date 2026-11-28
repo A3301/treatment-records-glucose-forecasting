@@ -1,0 +1,21 @@
+{
+  "platform": "Windows",
+  "python": "3.12.10",
+  "device": "CPU",
+  "dependencies": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "torch": "2.14.1+cpu",
+    "xgboost": "3.4.1",
+    "openpyxl": "3.1.5",
+    "xlrd": "2.0.2",
+    "joblib": "1.6.0",
+    "methcomp": "1.0.0",
+    "torchdiffeq": "0.2.5",
+    "shapely": "2.2.0",
+    "statsmodels": "0.15.0"
+  }
+}

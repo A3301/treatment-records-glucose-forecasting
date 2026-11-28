@@ -1,0 +1,38 @@
+[
+  {
+    "model": "ridge",
+    "estimator": "window-pooled RMSE",
+    "pump_minus_injections": -2.7091105746184425,
+    "ci": [
+      -4.697859649205974,
+      -0.6521604839807925
+    ]
+  },
+  {
+    "model": "ridge",
+    "estimator": "person-mean RMSE",
+    "pump_minus_injections": -2.131378322215454,
+    "ci": [
+      -4.062102487750793,
+      -0.19443237160206484
+    ]
+  },
+  {
+    "model": "xgb",
+    "estimator": "window-pooled RMSE",
+    "pump_minus_injections": -2.9072393332422735,
+    "ci": [
+      -5.490295612027493,
+      -0.4133588395953877
+    ]
+  },
+  {
+    "model": "xgb",
+    "estimator": "person-mean RMSE",
+    "pump_minus_injections": -2.8134576604373915,
+    "ci": [
+      -5.365646228995215,
+      -0.3061798807820477
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "fold": 0,
+    "arm": "neutral",
+    "epochs": 10,
+    "inner_rmse": 38.654170989990234,
+    "elapsed_s": 89.51611810000031
+  },
+  {
+    "fold": 0,
+    "arm": "channels",
+    "epochs": 8,
+    "inner_rmse": 40.34208679199219,
+    "elapsed_s": 67.34431739999854
+  },
+  {
+    "fold": 0,
+    "arm": "physical",
+    "epochs": 7,
+    "inner_rmse": 39.478782653808594,
+    "elapsed_s": 56.13082259999646
+  },
+  {
+    "fold": 1,
+    "arm": "neutral",
+    "epochs": 7,
+    "inner_rmse": 34.09224319458008,
+    "elapsed_s": 64.86102689999097
+  },
+  {
+    "fold": 1,
+    "arm": "channels",
+    "epochs": 10,
+    "inner_rmse": 33.33043670654297,
+    "elapsed_s": 82.52343040000414
+  },
+  {
+    "fold": 1,
+    "arm": "physical",
+    "epochs": 9,
+    "inner_rmse": 33.23194885253906,
+    "elapsed_s": 70.1813659999898
+  },
+  {
+    "fold": 2,
+    "arm": "neutral",
+    "epochs": 10,
+    "inner_rmse": 40.71416091918945,
+    "elapsed_s": 81.20992350000597
+  },
+  {
+    "fold": 2,
+    "arm": "channels",
+    "epochs": 8,
+    "inner_rmse": 44.13945770263672,
+    "elapsed_s": 59.76957430000766
+  },
+  {
+    "fold": 2,
+    "arm": "physical",
+    "epochs": 8,
+    "inner_rmse": 43.058448791503906,
+    "elapsed_s": 58.2159479999973
+  },
+  {
+    "fold": 3,
+    "arm": "neutral",
+    "epochs": 8,
+    "inner_rmse": 36.2214241027832,
+    "elapsed_s": 72.34946780001337
+  },
+  {
+    "fold": 3,
+    "arm": "channels",
+    "epochs": 8,
+    "inner_rmse": 35.29724884033203,
+    "elapsed_s": 66.59099260000221
+  },
+  {
+    "fold": 3,
+    "arm": "physical",
+    "epochs": 10,
+    "inner_rmse": 35.27503204345703,
+    "elapsed_s": 70.45704629999818
+  },
+  {
+    "fold": 4,
+    "arm": "neutral",
+    "epochs": 7,
+    "inner_rmse": 34.5551872253418,
+    "elapsed_s": 70.50617399999464
+  },
+  {
+    "fold": 4,
+    "arm": "channels",
+    "epochs": 6,
+    "inner_rmse": 35.57273864746094,
+    "elapsed_s": 55.38310379999166
+  },
+  {
+    "fold": 4,
+    "arm": "physical",
+    "epochs": 6,
+    "inner_rmse": 35.3018684387207,
+    "elapsed_s": 54.46343970000453
+  }
+]

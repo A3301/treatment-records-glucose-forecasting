@@ -1,0 +1,13 @@
+{
+ "best_data_driven": "xgb",
+ "n_events": 27,
+ "sens_diff_ci": [
+  -0.2857142857142857,
+  0.21052631578947367
+ ],
+ "fa_diff_ci": [
+  -0.006134969325153375,
+  0.0
+ ],
+ "descriptive_only": true
+}

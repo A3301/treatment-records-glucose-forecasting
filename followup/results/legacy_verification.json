@@ -1,0 +1,24 @@
+{
+  "S2_context": [
+    {
+      "insulin": false,
+      "scored": 1177,
+      "with_context": 769,
+      "overlap_actual": 0,
+      "overlap_120": 0
+    },
+    {
+      "insulin": true,
+      "scored": 1387,
+      "with_context": 1063,
+      "overlap_actual": 0,
+      "overlap_120": 0
+    }
+  ],
+  "archived_H5": {
+    "pooled_diff": 1.030731201171875,
+    "diff_lo": -1.6082089692681163,
+    "diff_hi": 3.8019408719174543,
+    "p": 0.3979024419357659
+  }
+}

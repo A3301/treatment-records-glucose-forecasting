@@ -1,0 +1,16 @@
+order,pattern,drug_class,rapid_frac,regular_frac,nph_frac,long_frac,note
+1,aspart 70/30|novomix,insulin_premix,0.30,0,0.70,0,biphasic insulin aspart 30: 30% soluble aspart + 70% protamine-crystallised aspart (NovoLog Mix 70/30 USPI section 11); protamine aspart modelled with the NPH absorption time (assumption)
+2,humulin 70/30|novolin 30r|scilin m30|30r\b|m30\b,insulin_premix,0,0.30,0.70,0,premixed human insulin 70% isophane / 30% regular (Humulin 70/30 USPI 11; Novolin 70/30 USPI 16.1); SciLin M30 assumed identical (no English label)
+3,gansulin 40r|40r\b,insulin_premix,0,0.40,0.60,0,premixed human insulin 40% regular / 60% NPH from the product name; no official English label found (doğrulanamadı)
+3.5,novolin 50r|humulin 50/50|50r\b,insulin_premix,0,0.50,0.50,0,premixed human insulin 50% regular / 50% NPH from the product name (ShanghaiT1DM only; added under Paper 2 plan disi 1; not present in ShanghaiT2DM)
+4,degludec|detemir|glargine|glarigine|toujeo|lantus|levemir|tresiba,insulin_long,0,0,0,1,long-acting basal analogue; steady-state constant appearance of the 24-h dose (degludec t1/2 ~25 h Tresiba USPI 12.3; glargine relatively constant profile Lantus USPI 12.3; detemir Cmax 6-8 h Levemir USPI 12.3 - approximation)
+5,aspart|glulisine|lispro|novorapid|humalog|apidra,insulin_rapid,1,0,0,0,rapid-acting analogue
+6,novolin r|gansulin r|humulin r|regular|\br\b,insulin_regular,0,1,0,0,regular human insulin (also CSII Novolin R)
+7,acarbose|voglibose|miglitol,agi,,,,,alpha-glucosidase inhibitor (taken with meals)
+8,metformin,biguanide,,,,,
+9,gliclazide|glimepiride|gliquidone|glipizide|glibenclamide,sulfonylurea,,,,,
+10,repaglinide|nateglinide,glinide,,,,,prandial secretagogue
+11,sitagliptin|linagliptin|saxagliptin|vildagliptin|alogliptin,dpp4,,,,,combination tablets with metformin also flag biguanide
+12,dapagliflozin|canagliflozin|empagliflozin,sglt2,,,,,
+13,liraglutide|dulaglutide|semaglutide|exenatide,glp1ra,,,,,
+14,pioglitazone|rosiglitazone,tzd,,,,,

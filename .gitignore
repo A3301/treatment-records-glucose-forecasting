@@ -1,0 +1,16 @@
+inputs/
+local_run/
+historical/data/
+historical/results/preds/
+historical/configs/folds_shanghai.json
+**/agent_audit.csv
+**/m2_h8_person_params.csv
+**/__pycache__/
+**/.pytest_cache/
+*.npz
+*.parquet
+*.xlsx
+*.xls
+*.joblib
+*.pt
+*.pth

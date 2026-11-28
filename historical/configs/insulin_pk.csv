@@ -1,0 +1,6 @@
+key,value,unit,source
+ke,0.138,1/min,"Hovorka 2004 population value as tabulated by Boiroux et al. DYCOPS 2010 Table 1 (original paper paywalled; Wilinska 2010 gives N(0.14; 0.035^2) citing Hovorka 2002)"
+VI,0.12,L/kg,"Hovorka 2004 as tabulated by Boiroux et al. DYCOPS 2010 Table 1 (Wilinska 2010: N(0.12; 0.012^2))"
+tmax_rapid,60,min,"plasma tmax: Apidra USPI 12.3 median 60 min (T1D, 0.15 U/kg; T2D 100 min); NovoLog USPI 12.3 median 40-50 min; Humalog USPI 12.3 median 1.0 h (20 U). 60 min chosen; sensitivity x0.67/x1.5"
+tmax_regular,120,min,"plasma tmax: Humulin R U-100 USPI 12.3 median ~2 h (T1D, 12 U); Novolin R label 12.3 1.5-2.5 h (healthy, 0.1 U/kg)"
+tmax_nph,240,min,"plasma tmax: Humulin N USPI 12.3 median ~4 h (healthy, 0.4 U/kg); Novolin N label gives no numeric tmax"

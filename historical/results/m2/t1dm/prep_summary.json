@@ -1,0 +1,13 @@
+{
+ "windows_libre_eligible": 493,
+ "excl_iv": 17,
+ "excl_future_dose": 30,
+ "macro_incomplete": 148,
+ "m2_eligible": 314,
+ "persons": 12,
+ "regimen_persons": {
+  "csii": 9,
+  "sc": 3
+ },
+ "windows_with_meal_dose": 155
+}

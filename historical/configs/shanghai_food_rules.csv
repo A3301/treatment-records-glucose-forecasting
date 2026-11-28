@@ -1,0 +1,133 @@
+order,category,pattern,fdc_id,note
+1,not_available,data not available|fasting for medical,UNMAPPED,no food information -> meal incomplete
+2,water,^(warm |boiled |plain )?water$,ZERO,no macronutrients
+3,sugar,^(white |brown )?sugar$|^glucose|^honey$,2710258,Sugar white granulated
+4,coffee_milk,coffee.*milk|milk.*coffee|latte|milk tea,2705384,Milk NFS (latte/coffee with milk mostly milk)
+5,coffee,coffee,2710375,Coffee brewed
+6,tea,^(green |black |lemon |jasmine |oolong |sugar free )?tea$,2710490,Tea hot leaf green
+7,milk_cereal,milk cereal,2708383,Oatmeal made with milk no added fat
+8,porridge,porridge|congee|gruel|cereal paste|(red|mung|green|sweet) bean.*soup|^bean soup|sweet soup,2708360,Cereal cooked NFS (porridge and sweet bean soups)
+9,soymilk,soy ?bean milk|soymilk|soy milk,2705405,Soy milk unsweetened
+10,yogurt,yogh?urt,2705414,Yogurt NFS
+11,milk,\bmilk\b,2705384,Milk NFS
+12,beer,\bbeer\b,2710616,Beer
+13,rice_wine,^(yellow )?rice wine$|^yellow wine$,2710691,Wine rice
+14,wine,^((red|white|ginseng|grape) )?wine$|^liquor$,2710688,Wine red
+15,protein_powder,protein powder,2710745,Nutritional powder mix protein NFS
+16,sesame_powder,sesame.*powder|walnut powder,2707586,Sesame seeds (ground sesame/walnut powder)
+17,meal_powder,meal replacement|nutrition(al)? powder|powder,2710740,Nutritional powder mix NFS
+18,dry_cereal,\b(cereal|oats?|oatmeal|muesli|granola)\b,2708489,Oats raw (portions 20-100 g are dry weight)
+19,fried_rice,fried rice|rice fried,2708404,Rice white cooked made with oil
+20,glutinous,rice cake|rice dumpling|sticky rice(?! ball)|glutinous|zongzi,2708348,Cake made with glutinous rice and dried beans
+21,rice_pastry,rice ball|tangyuan|moon ?cake|pastry|\bpuff\b,2708050,Pastry Chinese made with rice flour
+22,brown_rice,(black|brown|red|mixed) rice,2708414,Rice brown cooked no added fat
+23,rice,\brice\b,2708408,Rice white cooked no added fat
+24,meat_bun,(pork|meat|beef|chicken|stuffed|soup|xiaolong).*\bbuns?\b|pan[- ]?fried buns?|baozi,2708724,Bao bun
+25,plain_bun,steamed .*(bread|buns?)|steamed twisted roll|mantou|corn (bun|bread)|twisted roll|vegetable bun|\bbuns?\b,2708725,Bao bun no meat (steamed bread)
+26,dumpling,dumpling|wonton|jiaozi|pot ?sticker|ravioli,2708708,Wonton dumpling or pot sticker steamed
+27,spring_roll,spring roll|egg roll,2708702,Egg roll with beef and/or pork
+28,noodle_wholegrain,(buckwheat|whole wheat|wholegrain|whole grain) noodles?|soba,2708353,Noodles whole grain cooked
+29,noodle_rice,vermicelli|rice noodles?|glass noodles?,2708356,Rice noodles cooked
+30,noodle_instant,instant noodles?|ramen,2709153,Ramen bowl NFS
+31,pasta,pasta|spaghetti|macaroni,2708357,Pasta cooked
+32,noodles,noodles?|lo mein,2708352,Noodles cooked
+33,bread_wholewheat,(whole wheat|buckwheat|wholemeal|brown) bread,2707709,Bread whole wheat
+34,bread_rye,rye bread,2707755,Bread rye
+35,bread_multigrain,(coarse grain|coarase grain|corase grain|multigrain|mixed grain|grain) bread,2707777,Bread multigrain
+36,bread,toast|bread,2707598,Bread white
+37,sandwich,sandwich,2706880,Sandwich NFS
+38,hamburger,hamburger|burger,2706920,Hamburger NFS
+39,pizza,pizza,2708614,Pizza cheese from restaurant NS crust
+40,croissant,croissant,2707678,Croissant
+41,cake,(?<!pan)cake,2707886,Cake sponge
+42,cookie,cookie,2707899,Cookie NFS
+43,cracker,biscuit|cracker,2708132,Crackers NFS (Chinese biscuits)
+44,pie,\bpie\b,2707993,Pie NFS
+45,pancake,pancake|crepe|pockets?\b,2708343,Chinese pancake
+46,fried_dough,dough stick|fried dough|youtiao|doughnut|donut,2708062,Doughnut NFS (fried dough)
+47,chocolate,chocolate,2710328,Chocolate candy
+48,candy,candy|sweets,2710325,Candy NFS
+49,ice_cream,ice cream,2705629,Ice cream NFS
+50,grain_other,coarse grain|coarase grain|corase grain|coarce grain|coarse grai\b|mixed grains?|multigrain|millet|staple food|\bgrains?\b|sorghum|coix,2708414,Rice brown cooked (mixed-grain rice proxy)
+51,broth_soup,(pigeon|fish|loach|pork|\bpig|bone|chicken|duck|beef|cow tail|oxtail|rib|mutton|lamb|carp|clam|shrimp|meat|ginseng|ginger|crucian).*soup|^broth$,2707132,Soup broth
+52,soup,soup,2709144,Soup NFS
+53,sausage,sausage,2706190,Sausage NFS
+54,luncheon,luncheon|spam,2706205,Luncheon meat NFS
+55,ham,\bham\b|bacon,2705878,Ham
+56,meatball,meat ?balls?|fish ?balls?,2706467,Meatballs with sauce
+57,shrimp_mixed,(shrimp|prawn).*\b(with|and)\b|\b(with|and)\b.*(shrimp|prawn),2706827,Shrimp chow mein or chop suey no noodles
+58,shrimp,shrimp|prawn,2706363,Shrimp steamed or boiled
+59,crab,\bcrabs?\b|hairy crab,2706344,Crab
+60,shellfish,clam|mussel|scallop|oysters?(?! mushroom| sauce)|sea cucumber|seafood,2706342,Clams steamed or boiled
+61,abalone,abalone,2706337,Abalone
+62,cephalopod,squid|octopus|cuttlefish,2706331,Octopus
+63,frog,frog,2706330,Frog legs
+64,fish_fried,(fried|dry-fried|deep-fried).*(fish|pomfret|hairtail|croaker|perch|eel|carp),2706227,Fish NS as to type fried
+65,fish,fish|hairtail|croaker|croker|pomfret|perch|\beel\b|loach|carp|salmon|\bcod\b|mackerel|tuna|\bbass\b|tilapia|anchovy|herring|sardine|bream|snakehead|basa|halibut,2706228,Fish NS as to type steamed
+66,beef_mixed,beef.*\b(with|and)\b|\b(with|and)\b.*beef,2706742,Beef chow mein or chop suey no noodles
+67,beef,beef|beaf|steak|cow tail|oxtail|brisket|tenderloin,2705822,Beef NFS
+68,lamb,mutton|lamb|goat,2705905,Lamb NS as to cut
+69,chicken_mixed,chicken.*\b(with|and)\b|\b(with|and)\b.*chicken,2706798,Chicken or turkey chow mein or chop suey no noodles
+70,chicken,chicken|turkey|nugget,2706027,Chicken thigh NS as to cooking method skin eaten
+71,duck,duck(?! egg)|goose|pigeon|squab,2706137,Duck cooked skin eaten
+72,pork_mixed,(pork|meat|\bribs?\b|minced|\bpig).*\b(with|and)\b|\b(with|and)\b.*(pork|meat),2706771,Pork chow mein or chop suey no noodles
+73,pork,pork|meat|\bribs?\b|\bpig|chop|floss|minced,2705862,Pork NFS
+74,egg_duck,duck eggs?\b|salted eggs?\b|preserved eggs?\b|century eggs?\b|egg yolk,2707176,Duck egg cooked
+75,egg_white,egg white,2707170,Egg white cooked no added fat
+76,egg_cooked_fat,(scrambled|scrabled|fried|omelet|omelette).*\beggs?\b|\beggs?\b.*\b(with|and)\b|\b(with|and)\b.*\beggs?\b,2707200,Egg omelet or scrambled egg made with oil
+77,egg,\beggs?\b,2707154,Egg whole boiled or poached
+78,tofu_dense,dried bean curd|tofu skin|bean curd (roll|blade|skin|sheet|knot|stick)|smoked bean curd|tofu knot|gluten|seitan,2707448,Soybean curd deep fried (dense tofu products proxy)
+79,tofu,tofu|bean curd|soybean curd|douhua,2707435,Soybean curd
+80,gourd,winter melon|wax gourd|white gourd|towel gourd|bottle gourd|zucchini|loofah|squash|(?<!bitter )gourd,2710004,Winter melon cooked
+81,bitter_gourd,bitter (gourd|melon),2709878,Bitter melon cooked
+82,green_beans,green beans?|sword beans?|cowpeas?|snow peas?|string beans?|long beans?,2709851,Green beans cooked from restaurant
+83,sprouts,sprouts?,2709768,Bean sprouts raw
+84,mung_bean,mung beans?,2707389,Mung beans cooked
+85,broad_bean,broad beans?|fava,2707367,Fava beans cooked
+86,legumes,red beans?|kidney beans?|adzuki|lotus nut|lotus seed|green soybeans?|edamame|soybeans?|\bpeas?\b|\bbeans?\b|chickpeas?,2707347,Beans NFS
+87,sweet_potato,sweet potato(?! lea)|purple potato,2709701,Sweet potato boiled NS as to fat
+88,potato,(?<!sweet )potato(?!.*lea),2709382,Potato NFS
+89,taro,taro,2709567,Taro cooked
+90,yam,\byam\b|chinese yam,2709388,Potato boiled no added fat (Chinese yam proxy)
+91,corn,\bcorn\b|maize,2709909,Corn cooked from restaurant
+92,pumpkin,pumpkin(?! seed),2709692,Pumpkin cooked
+93,lotus_root,lotus,2709936,Lotus root cooked
+94,water_chestnut,water chestnut,2710003,Water chestnut
+95,dried_fruit,red dates?|\bjujube|\bdates?\b|wolfberr|goji|raisins?|dried fruit|longan,2709212,Raisins (dried fruit proxy)
+96,grapefruit,grapefruit|pomelo,2709165,Grapefruit raw
+97,apple,(?<!pine)apple(?! cider),2709215,Apple raw
+98,orange,orange|orance|tangerine|mandarin|citrus|navel|kumquat|dekopon,2709171,Orange raw
+99,banana,banana,2709224,Banana raw
+100,pear,\bpears?\b,2709254,Pear raw
+101,peach,peach,2709249,Peach raw
+102,grape,grapes?\b,2709237,Grapes raw
+103,kiwi,kiwi,2709239,Kiwi fruit raw
+104,watermelon,watermelon(?! seed),2709270,Watermelon raw
+105,melon,cantaloupe|hami|honeydew|muskmelon|\bmelon\b(?! seed),2709226,Cantaloupe raw
+106,plum,\bplums?\b,2709265,Plum raw
+107,pitaya,pitaya|dragon fruit,2709234,Dragon fruit
+108,fruit,fruit|avocado|berry|berries|cherr|mango|pineapple|lychee|litchi|persimmon|pomegranate|guava|papaya|strawberr|blueberr|loquat|apricot|\bfigs?\b,2709213,Fruit NFS
+109,peanut,peanuts?,2707512,Peanuts NFS
+110,walnut,walnuts?,2707531,Walnuts
+111,seeds,(melon|sunflower|pumpkin) seeds?,2707585,Sunflower seeds NFS
+112,chia,chia,2707590,Chia seeds
+113,sesame,sesame,2707586,Sesame seeds
+114,nuts,\bnuts?\b|almond|cashew|pistachio|hazelnut|pine nut|macadamia|chestnut,2707504,Mixed nuts NFS
+115,pickled_radish,dried radish|pickled radish,2710099,Radishes pickled
+116,pickles,pickles?|sauerkraut|kimchi|preserved vegetable|mustard tuber,2710097,Pickles NFS
+117,cucumber,cucumber,2709784,Cucumber raw
+118,tomato,tomato,2709719,Tomatoes raw
+119,lettuce,lettuce|romaine|salad,2709789,Lettuce raw
+120,spinach,(?<!water )spina(ch|ge),2710791,Spinach cooked as ingredient
+121,celery,celery,2709906,Celery cooked
+122,eggplant,eggplant|aubergine,2709930,Eggplant cooked fat added
+123,mushroom,mushroom|fungus|enoki|shiitake|tremella|pleurotus|agrocybe,2709939,Mushrooms fresh cooked fat added
+124,cauliflower,cauliflower,2710801,Cauliflower cooked as ingredient
+125,broccoli,broccoli,2710792,Broccoli cooked as ingredient
+126,radish,radish|raddish|turnip|daikon,2709803,Radish
+127,carrot,carrot,2710793,Carrots cooked as ingredient
+128,seaweed,kelp|laver|sea ?weed|nori,2709990,Seaweed cooked fat added
+129,veg_other,pepper|onion|scallion|leek|garlic|ginger|chili|bamboo|asparagus|okra,2710036,Asian stir fry vegetables cooked fat added
+130,cabbage_green,(?<!chinese )(?<!hangzhou )cabbage,2709891,Cabbage green cooked with oil
+131,veg_boiled,boiled +vegetables?,2709887,Cabbage Chinese cooked no added fat
+132,veg_leafy,vegetables?|vegtables?|greens?|chinese cabbage|hangzhou cabbage|bok choy|pak choi|amaranth|crown daisy|water spinach|shepherd|medicago|leaves|choy|kale|chard|watercress|purslane,2709888,Cabbage Chinese cooked fat added (leafy greens)

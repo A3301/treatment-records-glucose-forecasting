@@ -1,0 +1,41 @@
+{
+ "s_ext_person_p5_p50_p95": [
+  4.57883574e-05,
+  8.811267e-05,
+  0.00012666775999999998
+ ],
+ "s_ext_bounds": [
+  1e-05,
+  0.003
+ ],
+ "sigma_person_p5_p50_p95": [
+  1.68994299e-06,
+  2.7415983e-06,
+  4.4264136e-06
+ ],
+ "p1_window_p5_p50_p95": [
+  0.01170745,
+  0.013540451,
+  0.016925452
+ ],
+ "iext_t0_insulin_windows_p5_p50_p95": [
+  0.0,
+  11.299863815307617,
+  35.3150634765625
+ ],
+ "drive_sext_x_mean_iext_p5_p50_p95": [
+  0.0,
+  0.001510510604911804,
+  0.004313713220350284
+ ],
+ "drive_over_p1_median": 0.10868556860045686,
+ "frac_windows_with_meal_dose": 0.3311081441922563,
+ "meal_dose_iu_median": 8.0,
+ "spearman_meal_dose_vs_carbs": [
+  -0.04561977604290766,
+  0.31059937716639224
+ ],
+ "n_windows_meal_dose": 496,
+ "within_person_cv_meal_dose_median": 0.2817928690358096,
+ "n_persons_cv": 34
+}

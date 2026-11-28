@@ -1,0 +1,4 @@
+{
+  "max_absolute_fold_arm_rmse_shift": 0.009300796121401333,
+  "description": "Same selected alpha and normalizer, double-precision SVD instead of original solver"
+}

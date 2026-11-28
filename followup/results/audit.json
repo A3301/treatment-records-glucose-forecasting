@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "windows_all": 3795,
+    "raw_treatment_rows_parsed": 5711,
+    "raw_field_count_distinct": 20,
+    "legacy_libre_windows": 3520,
+    "legacy_total": 2750,
+    "legacy_insulin": 1498,
+    "legacy_merged_with_component_after_t0_insulin": 4,
+    "legacy_comparable_insulin": 1494,
+    "legacy_comparable_persons": 59,
+    "legacy_post_t0_bolus": 0,
+    "legacy_post_t0_drug": 105,
+    "legacy_treatment_vector_changed_plus15": 32,
+    "legacy_drug_class_changed_plus15": 6,
+    "legacy_meal_agi_changed_plus15": 29,
+    "broad_total_scored": 2920,
+    "broad_insulin_scored": 1583,
+    "broad_insulin_persons": 59,
+    "broad_added_vs_legacy_insulin_scored": 89,
+    "broad_intervening_event_insulin_scored": 89,
+    "broad_visible_nonlong_meal_dose_insulin": 516,
+    "broad_without_recorded_dose_pump_drug_insulin": 6,
+    "broad_incomplete_24h_insulin_scored": 125,
+    "broad_event_onset_target_offsets_minutes": [
+      60
+    ]
+  },
+  "input_sha256": {
+    "shanghai_windows.npz": "eedec67ad8e07344480da274a0e7569acf088fc80b8a7ac120f9d62282a93d5f",
+    "shanghai_windows.parquet": "6696251ea756ea83e82c82eb80f5941a880818da0feeb0d003d065ffccef3bfd",
+    "shanghai_insulin_events.parquet": "bb6196fcda481b876bfc300e2a3d6811351e88436c0a69dd8c211f0e181deb04",
+    "frozen_folds": "2ecd0caadaa3cb89c62237362b75851d2dbcfe737011eaa9e3938d9cbe3e167b"
+  },
+  "figshare_v5_md5": "4bfb61cfa506b48155fd9e841ee48e21"
+}

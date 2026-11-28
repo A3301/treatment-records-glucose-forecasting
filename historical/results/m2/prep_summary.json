@@ -1,0 +1,31 @@
+{
+ "windows_libre_eligible": 3520,
+ "excl_iv": 6,
+ "excl_future_dose": 39,
+ "macro_incomplete": 733,
+ "m2_eligible": 2750,
+ "m2_eligible_insulin": 1498,
+ "persons_insulin": 59,
+ "m2_eligible_no_insulin": 1252,
+ "persons_no_insulin": 40,
+ "regimen_persons": {
+  "none": 41,
+  "csii": 34,
+  "sc": 25
+ },
+ "lookback_incomplete": 186,
+ "windows_with_meal_dose": 496,
+ "windows_agi_now": 839,
+ "taus_min": {
+  "rapid": 51.6,
+  "regular": 112.2,
+  "nph": 232.5
+ },
+ "folds_persons": {
+  "0": 20,
+  "1": 20,
+  "2": 20,
+  "3": 20,
+  "4": 20
+ }
+}
