@@ -1,31 +1,61 @@
-# Treatment records and postprandial glucose forecasting in insulin-treated type 2 diabetes
+# Treatment-record gradient boosting for postprandial glucose forecasting
 
-Research software, analysis settings and aggregate results for the study of treatment records and postprandial glucose forecasting. The historical analysis code and results are in `historical/`. The exploratory record-availability and regimen analyses are in `followup/`. The historical hypothesis labels H5–H8 correspond to H1–H4 in the article. Scenario S1 evaluates new participants and S2 uses first-day personalisation.
+Code, prepared inputs, held-out predictions and aggregate results for the study "Treatment-record gradient boosting for postprandial glucose forecasting in insulin-treated type 2 diabetes with person-level validation". Every table and figure of the article and its Supplementary Material is built from the files in `results/` and `run/`.
+
+## Contents
+
+| Folder | Content |
+| --- | --- |
+| `src/` | Data preparation, the hybrid ODE (`model_hybrid.py`, `physiology.py`, `treatment/treatment_hybrid_model.py`), insulin absorption (`treatment/insulin_pk.py`), treatment-record parsing (`treatment/insulin_events.py`) and tabular baselines (`baselines/`) |
+| `analysis/` | Strict mealtime cohort (`strict_cohort.py`), model training (`run_experiments.py`), job queues (`run_all_jobs.py`, `run_stacking_jobs.py`), aggregation and statistics (`aggregate_results.py`, `cv_models.py`), SHAP, events and cohort tables (`supporting_analyses.py`), reported numbers (`build_numbers.py`) and figures (`build_figures.py`, `build_figure_1.py`) |
+| `configs/` | Person-level folds, insulin absorption settings, drug-class and food-matching rules |
+| `data/processed/` | Meal windows and treatment events derived from ShanghaiT2DM |
+| `run/` | Prepared model inputs (`run/data/processed`), held-out predictions of every model and fold (`run/preds`, three seeds each), cross-fitted hybrid forecasts for stacking (`run/stack`) and the cohort audit (`run/audit`) |
+| `results/` | Aggregate results: accuracy by model and horizon, paired contrasts, events, error grids, cohort table, SHAP summaries |
+| `figures/` | Figures 1–5 as PNG and PDF |
 
 ## Data sources
 
-- [ShanghaiT2DM and ShanghaiT1DM, figshare version 5](https://doi.org/10.6084/m9.figshare.21600933.v5), released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). MD5 `4bfb61cfa506b48155fd9e841ee48e21`.
-- [USDA FoodData Central FNDDS, October 2024 CSV archive](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip). SHA-256 `5ccc25ec2777a8982fbb61378a42f415316173eb11e48c9a8ba4cb19f5a4f29c`.
+- ShanghaiT2DM, figshare version 5 (doi:10.6084/m9.figshare.21600933.v5), CC BY 4.0. MD5 of the archive: `4bfb61cfa506b48155fd9e841ee48e21`.
+- USDA FoodData Central FNDDS, October 2024 CSV archive (https://fdc.nal.usda.gov/download-datasets/). SHA-256: `5ccc25ec2777a8982fbb61378a42f415316173eb11e48c9a8ba4cb19f5a4f29c`.
 
-Download the source archives independently into a local `inputs/` directory. During reproduction, keep source records, generated fold assignments, predictions and other participant-level outputs in the local working directories.
+Place the ShanghaiT2DM archive at `data/shanghai_v5.zip`.
 
-## Reproduce the follow-up
+## Environment
 
-Use Python 3.12 and the dependencies in `historical/requirements.txt` plus `pyarrow`, `openpyxl` and `xlrd`. Install `pytest` to run the tests. The fitted follow-up used the versions listed in `followup/results/environment.json`. The commands below are for PowerShell from the repository root.
+Python 3.12 with the pinned packages in `requirements.txt`. Commands are run from the deposit root.
 
-```powershell
-python ./historical/prepare_m2_public_inputs.py --shanghai ./inputs/diabetes_datasets.zip --fndds ./inputs/FoodData_Central_survey_food_csv_2024-10-31.zip --with-transfer
-python -m pytest ./historical/tests/test_m2_insulin.py
-./followup/run_m2_followup.ps1 -Repo ./historical -Processed ./historical/data/processed -Archive ./inputs/diabetes_datasets.zip -RunFolder ./local_run
-python ./followup/audit_regimen.py --repo ./historical --scratch ./local_run/data/processed --events ./historical/data/processed/shanghai_insulin_events.parquet --tabular-results ./local_run/aggregate/tabular_effects.csv --output ./local_run/aggregate
-```
+## Run order
 
-## Results
+1. Optional, rebuild `data/processed` from the source archives (the files are included):
+   `python prepare_inputs.py --shanghai data/shanghai_v5.zip --fndds <FNDDS zip>`
+2. Strict mealtime cohort, treatment features and insulin curves:
+   `python analysis/run_experiments.py prepare --repo . --processed data/processed --archive data/shanghai_v5.zip --run run`
+   `python analysis/run_experiments.py prepare-pk --repo . --processed data/processed --archive data/shanghai_v5.zip --run run`
+3. All models, folds and seeds (about 4 h on 26 threads; finished jobs are skipped on restart):
+   `python analysis/run_all_jobs.py`, then `python analysis/run_stacking_jobs.py`
+4. Aggregate results, supporting analyses, numbers and figures:
+   `python analysis/aggregate_results.py --rev . --repo .`
+   `python analysis/supporting_analyses.py events --rev . --repo .` (also `cohort` and `shap`)
+   `python analysis/build_numbers.py --rev . --repo .`
+   `python analysis/build_figures.py --rev .` and `python analysis/build_figure_1.py --rev .`
 
-- The primary comparison is the 60-minute H5 row in `historical/results/m2/m2_tests.csv`.
-- Follow-up estimates and confidence intervals are in `followup/results/tabular_effects.csv`, `ode_effects.csv` and `weight_matched_effects.csv`.
-- Table S11 was aggregated from archived held-out errors in the same five folds. Its release tables are `followup/results/archived_regimen_crosscheck.csv` and `archived_regimen_heterogeneity.json`.
+Step 4 alone reproduces every table and figure from the included predictions.
 
-## License and citation
+## Where the reported results are
 
-See [LICENSE](LICENSE) for the MIT license applicable to this software and associated documentation. The original datasets have their own terms as identified above. Cite release v1.0.1 using [CITATION.cff](CITATION.cff). `SHA256SUMS.json` lists each file digest in the release.
+| Article item | File |
+| --- | --- |
+| Table 1 | `results/cohort_table.csv` |
+| Table 2, Figure 2 | `results/proposed_vs_comparators.csv`, `results/person_rmse_60.csv` |
+| Figures 3 and 4, Supplementary Tables S9–S11 | `results/contrasts.csv` |
+| Supplementary Tables S5–S7 | `results/accuracy.csv`, `run/preds/*.npz` (selected configuration and inner-validation RMSE of each fold in `info`) |
+| Supplementary Table S8 | `results/error_grids.csv` |
+| Supplementary Table S12 | `results/events.csv`, `results/event_contrasts.csv` |
+| Figure 5, Supplementary Table S13 | `results/shap_summary_60.csv`, `results/shap_cat_raw_60.npz` |
+| Cohort and window counts | `results/cohort.json`, `run/audit/audit.json` |
+| Numbers in the text | `results/paper_numbers.json` |
+
+## Licence and citation
+
+Code: MIT licence (`LICENSE`). Derived data, predictions and results: CC BY 4.0, as for the source dataset. Cite this release with `CITATION.cff`. `SHA256SUMS.json` lists the digest of every file.

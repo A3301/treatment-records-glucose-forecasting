@@ -1,0 +1,55 @@
+{
+ "windows": 1583,
+ "people": 59,
+ "regimen_people": {
+  "csii": 34,
+  "none": 1,
+  "sc": 24
+ },
+ "regimen_windows": {
+  "sc": 1037,
+  "csii": 463,
+  "none": 83
+ },
+ "meal_dose_windows": 516,
+ "meal_dose_windows_by_regimen": {
+  "sc": 358,
+  "csii": 158
+ },
+ "windows_by_regimen_total": {
+  "sc": 1037,
+  "csii": 463,
+  "none": 83
+ },
+ "intervening_event": 89,
+ "frozen_overlap": 1494,
+ "lookback_incomplete": 125,
+ "no_insulin_windows": 1337,
+ "no_insulin_people": 40,
+ "models": [
+  "hyb_A0",
+  "hyb_A1",
+  "hyb_A2",
+  "hyb_A3",
+  "hyb_A4",
+  "hyb_pk067",
+  "hyb_pk150",
+  "linear",
+  "persist",
+  "tab_cat_base",
+  "tab_cat_raw",
+  "tab_cat_stack_A0",
+  "tab_cat_stack_A4",
+  "tab_ridge_act",
+  "tab_ridge_base",
+  "tab_ridge_pk",
+  "tab_ridge_raw",
+  "tab_xgb_act",
+  "tab_xgb_base",
+  "tab_xgb_pk",
+  "tab_xgb_raw",
+  "tab_xgb_stack_A0",
+  "tab_xgb_stack_A0raw",
+  "tab_xgb_stack_A4"
+ ]
+}
